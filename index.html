@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Finding Nakamoto · Console</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script
+    src="https://unpkg.com/htmx.org@1.9.12"
+    integrity="sha384-TKmsQ9r5d9BR7W5InP7h7GGIrHdD4R+tA5TFaT0G1lrDiZ1uAQqUyumcCXASQhvY"
+    crossorigin="anonymous"
+    defer
+  ></script>
+</head>
+<body>
+
+  <div class="error-message" id="errorMessage"></div>
+  <div class="fallback-bg" id="fallbackBg"></div>
+
+  <video
+    id="backgroundVideo"
+    class="background-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    poster="media/noise.png"
+  >
+    <source src="media/background-loop.webm" type="video/webm" />
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="audio-enable">
+    <p>LOAD REALITY<br />Find Clarity...Bang in the middle.</p>
+    <button class="enable-button" id="enableBtn">START</button>
+  </div>
+
+  <div class="preloader" id="preloader">
+    <span id="counter">[000]</span>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+  <p class="text-element description">
+    THIS ACTOR SWAPS BETWEEN PLAYABLE REALITIES, ONCHAIN TOKENS,
+    AI AGENTS, AND CREATOR CONTROLS.
+  </p>
+
+  <nav class="text-element nav-links">
+    <a
+      href="https://github.com/retroverse404/finding-nakamoto-3d-world-environment"
+      data-reality="worlds"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      _WORLDS
+    </a>
+    <a
+      href="https://www.bitflow.finance/"
+      data-reality="tokens"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      _TOKENS
+    </a>
+    <a
+      href="https://github.com/radioclone/stacks-level-1-onboarding"
+      data-reality="agents"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      _AGENTS
+    </a>
+    <a
+      href="https://github.com/retroverse404/stacks-connect-bundle"
+      data-reality="dashboard"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      _DASHBOARD
+    </a>
+  </nav>
+
+  <div class="text-element footer">
+    <p>
+      Err: [404 - SIGNAL LOST]<br />
+      THIS IS A PROTOTYPE CONSOLE, NOT A SINGLE GAME.<br />
+      <span style="opacity: 0.7; font-size: 0.6rem;">
+        PRESS 'H' TO TOGGLE REFRACTION CONTROLS
+      </span>
+    </p>
+  </div>
+
+  <p class="text-element division">
+    BITCOIN LAYER2 ON STACKS • SIP-009 • BUILD: M1 • FPS:
+    <span id="fpsCounter"></span>
+  </p>
+
+  <p class="text-element signal">_NEXT: SELECT A REALITY ON THE LEFTFIELD.</p>
+
+  <div class="text-element central-text" id="reality-panel">
+    SELECT A WORLD · CONNECT A WALLET · MINT A TOKEN.<br />
+    AI AGENT GUIDE / WALKTHROUGH.
+  </div>
+
+  <audio id="startClickSound" preload="auto">
+    <source src="media/start-click.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="preloaderSound" preload="auto">
+    <source src="media/preloader.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="hoverSound" preload="auto">
+    <source src="media/hover.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="media/background-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
